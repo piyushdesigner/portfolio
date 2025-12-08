@@ -49,6 +49,13 @@ export const videoEditingSkills = [
     description: "Audio editing, noise reduction, and sound enhancement",
     color: "text-green-400",
   },
+  {
+    name: "AI Editing",
+    image_link: "/tools/artificial-intelligence.png",
+    icon: Volume2,
+    description: "AI Editing with Synthesia, HeyGen & Runway",
+    color: "text-green-400",
+  },
 ];
 
 export const specializations = [

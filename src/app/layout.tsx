@@ -14,7 +14,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: "Piyush KAshyap – Video Editor & Motion Graphics Designer",
+    default: "Piyush Kashyap – Video Editor & Motion Graphics Designer",
     template: "%s | Piyush Kashyap",
   },
   description:
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     siteName: "Piyush kashyap Portfolio",
     images: [
       {
-        url: "/Piyush kAshyap.jpeg",
+        url: "/Piyush kashyap.jpeg",
         width: 1200,
         height: 630,
         alt: "Piyush kashyap - Video Editor",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     description:
       "Crafting cinematic edits, motion graphics, and powerful stories. Let's make your content stand out.",
     creator: "@Piyush kashyap", // update if you have a real Twitter handle
-    images: ["/Piyush kAshyap.jpeg"],
+    images: ["/Piyush kashyap.jpeg"],
   },
   verification: {
     google: "your-google-verification-code",
