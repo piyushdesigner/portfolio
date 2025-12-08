@@ -6,4 +6,6 @@ export const categories = [
   "Documentary",
   "Motion Graphics",
   "Explainer",
+  "3D Animation",
+  "Logo Animation",
 ];
